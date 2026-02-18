@@ -1,0 +1,2 @@
+Name,Gender,Age,Sex,Ascites,Hepatomegaly,Spiders,Edema,Bilirubin,Cholesterol,Albumin,Copper,Alk Phos,SGOT,Triglycerides,Platelets,Prediction,flag,username,timestamp
+text,,age,,ascites,hepatomegaly,spiders,edema,bilirubin,cholesterol,,copper,alk_phos,sgot,triglycerides,platelets,Prediction: text - None - age - None - ascites - hepatomegaly - spiders - edema - bilirubin - cholesterol -  - copper - alk_phos - sgot - triglycerides - platelets,,,2023-11-13 12:12:55.451435
